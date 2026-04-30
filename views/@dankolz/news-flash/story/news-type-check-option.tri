@@ -1,0 +1,4 @@
+<label>
+	<input type="checkbox" name="newsType" value="__id__" />
+	__title__
+</label>

@@ -1,0 +1,89 @@
+<div class="ei-css-grid ei-form-styles">
+	<style>
+		.news-type-options {
+			max-height: 200px;
+			overflow: auto;
+			
+		}
+		
+		.ei-form-styles {
+			.news-type-options {
+				label {
+					margin-bottom: 0;
+				}
+			}
+		}
+	</style>
+
+
+	<label class="xs7">
+		Title
+		<input type="text" name="title" required />
+	</label>
+	<label class="xs5">
+		Slug (use only characters lowercase a - z, numbers, and the -)
+		<input type="text" name="slug" pattern="[a-z0-9\-]+" required />
+	</label>
+	<label class="xs4">
+		Short title
+		<input type="text" name="shortTitle" />
+	</label>
+	<label class="xs2">
+		Publication date
+		<input type="date" name="pubDate" />
+	</label>
+	<label class="xs2">
+		Publication status
+		<select name="pubStatus">
+			<option value="draft">draft</option>
+			<option value="published">published</option>
+		</select>
+	</label>
+	<label class="xs2">
+		Highlighted post
+		<select name="highlighted">
+			<option value="no">no</option>
+			<option value="yes">yes</option>
+		</select>
+	</label>
+	<div class="xs2">
+		News type
+		<div class="news-type-options">
+			__$globals.newsTypes::./news-type-check-option__
+		</div>
+	</div>
+
+	<label class="xs4">
+		Thumbnail
+		<input type="text" data-view-component="@webhandle/image-input" name="thumbnail" data-image-dir="/img/news" />
+	</label>
+	<label class="xs4">
+		Page image
+		<input type="text" data-view-component="@webhandle/image-input" name="pageImg" data-image-dir="/img/news" />
+	</label>
+	<label class="xs4">
+		Social image
+		<input type="text" data-view-component="@webhandle/image-input" name="socialImg" data-image-dir="/img/news" />
+	</label>
+
+	<label class="xs6">
+		Short summary
+		<textarea class="" rows="7" name="shortSummary"></textarea>
+	</label>
+	<label class="xs6">
+		Social media summary
+		<textarea class="" rows="7" name="socialMediaSummary"></textarea>
+	</label>
+
+	<label class="xs12">
+		Description
+		<textarea class="html-editor" rows="7" name="desc"></textarea>
+	</label>
+	<label class="xs12">
+		Full Text
+		<textarea class="html-editor" rows="15" name="fullText"></textarea>
+	</label>
+</div>
+__$globals.externalResourceManager::@webhandle/image-input/createInputs__
+
+__::@webhandle/ckeditor-4/convertTextareas__

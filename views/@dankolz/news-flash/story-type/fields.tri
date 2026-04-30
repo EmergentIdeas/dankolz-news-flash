@@ -1,0 +1,12 @@
+<div class="ei-css-grid ei-form-styles">
+
+
+	<label class="xs7">
+		Title
+		<input type="text" name="title" required />
+	</label>
+	<label class="xs5">
+		Slug (use only characters lowercase a - z, numbers, and the -)
+		<input type="text" name="slug" pattern="[a-z0-9\-]+" required />
+	</label>
+</div>

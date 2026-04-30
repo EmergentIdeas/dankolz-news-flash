@@ -1,0 +1,9 @@
+<th>
+	<a href="__$globals.dreck.editPrefix____this.id__/edit">__this.title || this.id || this._id || 'unknown'__</a>
+</th>
+<th>
+	__pubDate__
+</th>
+<th>
+	__pubStatus__
+</th>

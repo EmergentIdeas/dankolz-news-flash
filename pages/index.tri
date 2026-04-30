@@ -1,0 +1,12 @@
+__::start__
+
+<p>
+	<a href="/admin/@dankolz/news-flash/story">storyDreck</a>
+</p>
+<p>
+	<a href="/admin/@dankolz/news-flash/story-type">typesDreck</a>
+</p>
+
+	__this['@dankolz/news-flash']::json__
+
+__::end__

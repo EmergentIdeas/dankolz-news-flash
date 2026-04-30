@@ -1,0 +1,33 @@
+{
+  "name": "@dankolz/news-flash",
+  "version": "1.0.1",
+  "description": "",
+  "main": "initialize-webhandle-component.mjs",
+  "private": true,
+  "scripts": {
+    "test": "export webhandleConfigFile=./conf/test.json; run-webhandle-inspect ./test/start.mjs",
+    "start": "export webhandleConfigFile=./conf/test.json; run-webhandle-inspect ./initialize-webhandle-component.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@repo.emergentideas.com:news-flash"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@dankolz/mongodb-data-service": "^1.0.11",
+    "@webhandle/ckeditor-4": "^1.0.2",
+    "@webhandle/image-input": "^1.0.2",
+    "@webhandle/initialize-webhandle-component": "^1.0.4",
+    "@webhandle/site-editor-bridge": "^1.0.4",
+    "@webhandle/users-data": "^1.0.0",
+    "dreck": "^2.0.1"
+  },
+  "files": [
+    "*.mjs",
+    "views/@dankolz/news-flash",
+    "README.md"
+  ]
+}

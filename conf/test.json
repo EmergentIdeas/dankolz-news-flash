@@ -1,0 +1,35 @@
+{
+	"dbs": [
+		{
+			"type": "mongodb",
+			"dbName": "newsflashtest",
+			"url": "mongodb://localhost:27017/",
+			"collectionNames": []
+		}
+	],
+	"@dankolz/news-flash": {
+		"storyLocals": {
+			"pretemplate": "start",
+			"posttemplate": "end",
+			"sortableTileContentTemplate": "@dankolz/news-flash/story/tile",
+			"fieldsTemplate": "@dankolz/news-flash/story/fields"
+			, "fieldHeaderCellsTemplate": "@dankolz/news-flash/story/properties-list-header"
+			, "fieldDataCellsTemplate": "@dankolz/news-flash/story/properties-list-row"
+		}
+		, "typesLocals": {
+			"pretemplate": "start"
+			, "posttemplate": "end"
+			, "fieldsTemplate": "@dankolz/news-flash/story-type/fields"
+			, "fieldHeaderCellsTemplate": "@dankolz/news-flash/story-type/properties-list-header"
+			, "fieldDataCellsTemplate": "@dankolz/news-flash/story-type/properties-list-row"
+		}
+	},
+	"@webhandle/session-cookie": {
+		"identity": {
+			"publicKeyBase64": "vZzc7yX4miKiwYkmZH77sLZOBPSfY5yHOl8QNaYQKbQ",
+			"privateKeyPKCS8Base64": "MC4CAQAwBQYDK2VwBCIEIM8ZXbXEjxvwihoZsZljWlRwvCoHCcER0iD2RYJHQcgi",
+			"symmetricKeyBase64": "HqQxA14I9GVIlj0R3OUpJNtMTiq45kUFPHu7YYMkYVU",
+			"nickname": "45yNgGEr3po26-1cVdwbY0-Dtaj5E3MFG2FfY5hLPK0"
+		}
+	}
+}
