@@ -5,7 +5,7 @@ GUI to manage news stories
 ## Install
 
 ```bash
-npm install git+ssh://git@repo.emergentideas.com/news-flash
+npm install @dankolz/news-flash
 ```
 
 ## Usage
