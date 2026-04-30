@@ -3,7 +3,6 @@
   "version": "1.0.1",
   "description": "",
   "main": "initialize-webhandle-component.mjs",
-  "private": true,
   "scripts": {
     "test": "export webhandleConfigFile=./conf/test.json; run-webhandle-inspect ./test/start.mjs",
     "start": "export webhandleConfigFile=./conf/test.json; run-webhandle-inspect ./initialize-webhandle-component.mjs"
