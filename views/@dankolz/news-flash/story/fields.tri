@@ -76,6 +76,11 @@
 	</label>
 
 	<label class="xs12">
+		External Link
+		<input type="text" name="externalLink" />
+	</label>
+
+	<label class="xs12">
 		Description
 		<textarea class="html-editor" rows="7" name="desc"></textarea>
 	</label>
